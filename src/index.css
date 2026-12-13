@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 
 a {
-  @apply text-black underline-none;
+  @apply text-black no-underline;
 }
 a:visited {
   @apply text-black;
